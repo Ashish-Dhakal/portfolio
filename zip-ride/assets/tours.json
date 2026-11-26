@@ -1,0 +1,79 @@
+[
+  {
+    "slug": "tampa-city-tour",
+    "name": "A little city. A lot to love.",
+    "title": "Tampa Sightseeing City Tour",
+    "type": "City tours",
+    "time": "2 hours",
+    "age": "Ages 6+",
+    "price": "$140\u2013$175",
+    "image": "cart",
+    "desc": "Discover Tampa\u2019s neighborhoods, waterfront views, colorful murals and local stories with your own guide."
+  },
+  {
+    "slug": "ybor-brewery-tour",
+    "name": "Good brews. Great company.",
+    "title": "Ybor City Brewery Tour",
+    "type": "Brewery tours",
+    "time": "2.5 hours",
+    "age": "Ages 21+",
+    "price": "$175\u2013$275",
+    "image": "gallery9",
+    "desc": "Explore the character of historic Ybor City, with local breweries, colorful streets and plenty to discover along the way."
+  },
+  {
+    "slug": "heights-brewery-tour",
+    "name": "Find your new favorite spot.",
+    "title": "Tampa Heights Brewery Tour",
+    "type": "Brewery tours",
+    "time": "2.5 hours",
+    "age": "Ages 21+",
+    "price": "$175\u2013$275",
+    "image": "gallery11",
+    "desc": "See another side of Tampa with a private cart, neighborhood murals and brewery stops in Tampa Heights."
+  },
+  {
+    "slug": "dive-bar-tour",
+    "name": "The local side of a night out.",
+    "title": "Tampa\u2019s Top Dive Bar Tour",
+    "type": "Brewery tours",
+    "time": "3 hours",
+    "age": "Ages 21+",
+    "price": "$175\u2013$275",
+    "image": "gallery3",
+    "desc": "Get your group together for a private ride between Tampa\u2019s dive bars. Let your guide handle the driving."
+  },
+  {
+    "slug": "holiday-tour",
+    "name": "A little holiday magic.",
+    "title": "Winter Village & Christmas Lights",
+    "type": "City tours",
+    "time": "1.5 hours",
+    "age": "Ages 6+ \u00b7 December",
+    "price": "Confirm pricing",
+    "image": "business",
+    "desc": "Enjoy the glow of Tampa\u2019s holiday lights and Winter Village with a seasonal open-air ride."
+  },
+  {
+    "slug": "private-parties",
+    "name": "Your people. Your kind of day.",
+    "title": "Private Parties",
+    "type": "Private events",
+    "time": "3-hour minimum",
+    "age": "Up to 5 per cart",
+    "price": "From $135/hour",
+    "image": "party",
+    "desc": "Bachelor and bachelorette parties, families and a night out with friends. Make the city part of your celebration."
+  },
+  {
+    "slug": "business-parties",
+    "name": "Take the team out of office.",
+    "title": "Business Parties",
+    "type": "Private events",
+    "time": "3-hour minimum",
+    "age": "Up to 20 guests \u00b7 4 carts",
+    "price": "Custom quote",
+    "image": "business",
+    "desc": "Build a custom itinerary between restaurants, bars and sightseeing, with up to four carts for your team."
+  }
+]

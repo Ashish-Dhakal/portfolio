@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore Tampa with Zip Ride. Golf cart sightseeing, brewery tours, private parties and local experiences."
+    />
+    <meta name="theme-color" content="#0755e9" />
+    <title>Find your Tampa experience | Zip Ride Tampa</title>
+    <link rel="icon" href="assets/images/logo.jpg" />
+    <link rel="stylesheet" href="assets/css/tailwind.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="topbar">
+      <span>TAMPA BAY. BETTER IN THE OPEN AIR.</span
+      ><a href="tel:+18137740404">Let’s talk: (813) 774-0404</a>
+    </div>
+    <header class="header">
+      <div class="nav-wrap">
+        <a href="index.html" aria-label="Zip Ride home"
+          ><img
+            src="assets/images/logo.jpg"
+            alt="Zip Ride"
+            class="logo"
+            loading="eager"
+            decoding="async"
+        /></a>
+        <nav aria-label="Main navigation" id="nav">
+          <a href="index.html">Home</a
+          ><a href="services.html" aria-current="page">Tours</a
+          ><a href="about.html">About</a><a href="our-drivers.html">Zip Team</a
+          ><a href="advertise.html">Advertise</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn primary" href="book.html">Book a ride</a
+          ><button
+            class="menu-toggle"
+            aria-controls="nav"
+            aria-expanded="false"
+            aria-label="Open menu"
+          >
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-intro wrap">
+        <span class="eyebrow">THE CITY IS YOURS</span>
+        <h1>Find your kind<br />of <em>good time.</em></h1>
+        <p>
+          Sightseeing, brewery hopping, celebrations and everything in between.
+          Pick a ride. Bring your people. We’ll show you around.
+        </p>
+      </section>
+      <section class="wrap section compact">
+        <div class="filters" role="group" aria-label="Filter tours">
+          <button
+            class="filter active"
+            data-filter="All experiences"
+            aria-pressed="true"
+          >
+            All experiences</button
+          ><button class="filter" data-filter="City tours" aria-pressed="false">
+            City tours</button
+          ><button
+            class="filter"
+            data-filter="Brewery tours"
+            aria-pressed="false"
+          >
+            Brewery tours</button
+          ><button
+            class="filter"
+            data-filter="Private events"
+            aria-pressed="false"
+          >
+            Private events
+          </button>
+        </div>
+        <p id="filter-status" class="sr-only" aria-live="polite"></p>
+        <div class="grid md:grid-cols-3 gap-6" id="tour-grid">
+          <article class="tour-card reveal" data-category="City tours">
+            <a href="tampa-city-tour.html" class="card-image"
+              ><img
+                src="assets/images/cart.jpg"
+                alt="Tampa Sightseeing City Tour"
+                class=""
+                loading="lazy"
+                decoding="async"
+              /><span class="pill">City tours</span
+              ><span class="image-plus" aria-hidden="true">+</span></a
+            >
+            <div class="card-body">
+              <div class="meta">2 hours<span>·</span>Ages 6+</div>
+              <h3>
+                <a href="tampa-city-tour.html">Tampa Sightseeing City Tour</a>
+              </h3>
+              <p>
+                Discover Tampa’s neighborhoods, waterfront views, colorful
+                murals and local stories with your own guide.
+              </p>
+              <div class="card-bottom">
+                <span
+                  ><strong>$140–$175</strong
+                  ><small>per group · up to 5</small></span
+                ><a class="text-link" href="tampa-city-tour.html"
+                  >Explore tour</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="tour-card reveal" data-category="Brewery tours">
+            <a href="ybor-brewery-tour.html" class="card-image"
+              ><img
+                src="assets/images/gallery9.jpg"
+                alt="Ybor City Brewery Tour"
+                class=""
+                loading="lazy"
+                decoding="async"
+              /><span class="pill">Brewery tours</span
+              ><span class="image-plus" aria-hidden="true">+</span></a
+            >
+            <div class="card-body">
+              <div class="meta">2.5 hours<span>·</span>Ages 21+</div>
+              <h3>
+                <a href="ybor-brewery-tour.html">Ybor City Brewery Tour</a>
+              </h3>
+              <p>
+                Explore the character of historic Ybor City, with local
+                breweries, colorful streets and plenty to discover along the
+                way.
+              </p>
+              <div class="card-bottom">
+                <span
+                  ><strong>$175–$275</strong
+                  ><small>per group · up to 5</small></span
+                ><a class="text-link" href="ybor-brewery-tour.html"
+                  >Explore tour</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="tour-card reveal" data-category="Brewery tours">
+            <a href="heights-brewery-tour.html" class="card-image"
+              ><img
+                src="assets/images/gallery11.jpg"
+                alt="Tampa Heights Brewery Tour"
+                class=""
+                loading="lazy"
+                decoding="async"
+              /><span class="pill">Brewery tours</span
+              ><span class="image-plus" aria-hidden="true">+</span></a
+            >
+            <div class="card-body">
+              <div class="meta">2.5 hours<span>·</span>Ages 21+</div>
+              <h3>
+                <a href="heights-brewery-tour.html"
+                  >Tampa Heights Brewery Tour</a
+                >
+              </h3>
+              <p>
+                See another side of Tampa with a private cart, neighborhood
+                murals and brewery stops in Tampa Heights.
+              </p>
+              <div class="card-bottom">
+                <span
+                  ><strong>$175–$275</strong
+                  ><small>per group · up to 5</small></span
+                ><a class="text-link" href="heights-brewery-tour.html"
+                  >Explore tour</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="tour-card reveal" data-category="Brewery tours">
+            <a href="dive-bar-tour.html" class="card-image"
+              ><img
+                src="assets/images/gallery3.jpg"
+                alt="Tampa’s Top Dive Bar Tour"
+                class=""
+                loading="lazy"
+                decoding="async"
+              /><span class="pill">Brewery tours</span
+              ><span class="image-plus" aria-hidden="true">+</span></a
+            >
+            <div class="card-body">
+              <div class="meta">3 hours<span>·</span>Ages 21+</div>
+              <h3>
+                <a href="dive-bar-tour.html">Tampa’s Top Dive Bar Tour</a>
+              </h3>
+              <p>
+                Get your group together for a private ride between Tampa’s dive
+                bars. Let your guide handle the driving.
+              </p>
+              <div class="card-bottom">
+                <span
+                  ><strong>$175–$275</strong
+                  ><small>per group · up to 5</small></span
+                ><a class="text-link" href="dive-bar-tour.html">Explore tour</a>
+              </div>
+            </div>
+          </article>
+          <article class="tour-card reveal" data-category="City tours">
+            <a href="holiday-tour.html" class="card-image"
+              ><img
+                src="assets/images/business.jpg"
+                alt="Winter Village & Christmas Lights"
+                class=""
+                loading="lazy"
+                decoding="async"
+              /><span class="pill">City tours</span
+              ><span class="image-plus" aria-hidden="true">+</span></a
+            >
+            <div class="card-body">
+              <div class="meta">1.5 hours<span>·</span>Ages 6+ · December</div>
+              <h3>
+                <a href="holiday-tour.html"
+                  >Winter Village & Christmas Lights</a
+                >
+              </h3>
+              <p>
+                Enjoy the glow of Tampa’s holiday lights and Winter Village with
+                a seasonal open-air ride.
+              </p>
+              <div class="card-bottom">
+                <span
+                  ><strong>Confirm pricing</strong
+                  ><small>Plan your experience</small></span
+                ><a class="text-link" href="holiday-tour.html">Explore tour</a>
+              </div>
+            </div>
+          </article>
+          <article class="tour-card reveal" data-category="Private events">
+            <a href="private-parties.html" class="card-image"
+              ><img
+                src="assets/images/party.jpg"
+                alt="Private Parties"
+                class=""
+                loading="lazy"
+                decoding="async"
+              /><span class="pill">Private events</span
+              ><span class="image-plus" aria-hidden="true">+</span></a
+            >
+            <div class="card-body">
+              <div class="meta">
+                3-hour minimum<span>·</span>Up to 5 per cart
+              </div>
+              <h3><a href="private-parties.html">Private Parties</a></h3>
+              <p>
+                Bachelor and bachelorette parties, families and a night out with
+                friends. Make the city part of your celebration.
+              </p>
+              <div class="card-bottom">
+                <span
+                  ><strong>From $135/hour</strong
+                  ><small>Plan your experience</small></span
+                ><a class="text-link" href="private-parties.html"
+                  >Explore tour</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="tour-card reveal" data-category="Private events">
+            <a href="business-parties.html" class="card-image"
+              ><img
+                src="assets/images/business.jpg"
+                alt="Business Parties"
+                class=""
+                loading="lazy"
+                decoding="async"
+              /><span class="pill">Private events</span
+              ><span class="image-plus" aria-hidden="true">+</span></a
+            >
+            <div class="card-body">
+              <div class="meta">
+                3-hour minimum<span>·</span>Up to 20 guests · 4 carts
+              </div>
+              <h3><a href="business-parties.html">Business Parties</a></h3>
+              <p>
+                Build a custom itinerary between restaurants, bars and
+                sightseeing, with up to four carts for your team.
+              </p>
+              <div class="card-bottom">
+                <span
+                  ><strong>Custom quote</strong
+                  ><small>Plan your experience</small></span
+                ><a class="text-link" href="business-parties.html"
+                  >Explore tour</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="pricing-note">
+          Prices reflect the original Zip Ride website and are subject to
+          confirmation. Brewery and dive bar prices vary by experience. Drinks
+          and inclusions should be confirmed when booking.
+        </p>
+      </section>
+      <section class="wrap section map-section" id="boundary">
+        <div>
+          <span class="eyebrow">OUR LITTLE CORNER OF TAMPA</span>
+          <h2>Right where<br />you want to be.</h2>
+          <p>Hyde Park. Downtown. Ybor City. Tampa Heights.</p>
+          <p>
+            We offer tour pickup and drop-off at hotels, Airbnbs and residences
+            within our boundary. Let’s confirm your location before you book.
+          </p>
+          <a class="btn outline" href="contact.html">Check my pickup</a>
+        </div>
+        <button
+          class="gallery-item map-button"
+          data-caption="Zip Ride service boundary map"
+          aria-label="Enlarge service boundary map"
+        >
+          <img
+            src="assets/images/map.jpg"
+            alt="Map showing the Zip Ride service boundary in Tampa"
+            class=""
+            loading="lazy"
+            decoding="async"
+          />
+        </button>
+      </section>
+      <section class="wrap faq-section reveal">
+        <div>
+          <span class="eyebrow">BEFORE YOU HOP ON</span>
+          <h2>A few good<br />questions.</h2>
+          <p>Still curious? <a href="contact.html">Let’s talk.</a></p>
+        </div>
+        <div>
+          <details>
+            <summary>How many people fit on a cart?<span>+</span></summary>
+            <p>
+              Each cart seats up to five guests. Business bookings can
+              accommodate up to twenty guests across four carts.
+            </p>
+          </details>
+          <details>
+            <summary>Can you pick us up?<span>+</span></summary>
+            <p>
+              Tours can pick up and drop off at your hotel, Airbnb, residence or
+              home within our service boundary. Contact us to confirm your
+              pickup location.
+            </p>
+          </details>
+          <details>
+            <summary>Are kids welcome?<span>+</span></summary>
+            <p>
+              City and holiday tours welcome riders age six and older. Brewery
+              and dive bar tours are for ages 21 and up. Bring an ID or
+              passport.
+            </p>
+          </details>
+          <details>
+            <summary>What should I know before riding?<span>+</span></summary>
+            <p>
+              Complete the tour consent form and review the rider code of
+              conduct. Wear your seatbelt and follow your driver’s instructions.
+              Digital payments only.
+            </p>
+          </details>
+          <details>
+            <summary>When can we ride?<span>+</span></summary>
+            <p>
+              City and brewery tours are offered Sunday through Saturday. Golf
+              cart taxi service runs Friday, Saturday and for events. Booking
+              availability is confirmed by Zip Ride.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="cta wrap reveal">
+        <div>
+          <span class="eyebrow">GOOD TIMES ARE A RIDE AWAY</span>
+          <h2>Your Tampa story<br />starts here.</h2>
+        </div>
+        <div>
+          <p>Bring your favorite people.<br />We’ll take care of the ride.</p>
+          <a class="btn dark" href="services.html">Find your ride</a>
+        </div>
+        <span class="cta-sun" aria-hidden="true">✳</span>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-grid">
+        <div>
+          <img
+            src="assets/images/logo.jpg"
+            alt="Zip Ride"
+            class="footer-logo"
+            loading="lazy"
+            decoding="async"
+          />
+          <p>A little more breeze.<br />A lot more Tampa.</p>
+          <a
+            href="https://www.instagram.com/zipridetampa/"
+            target="_blank"
+            rel="noopener"
+            >Instagram</a
+          >
+          ·
+          <a
+            href="https://www.tripadvisor.com/Attraction_Review-g34678-d25463729-Reviews-Zip_Ride-Tampa_Florida.html"
+            target="_blank"
+            rel="noopener"
+            >TripAdvisor</a
+          >
+        </div>
+        <div>
+          <h3>Take a look around</h3>
+          <a href="services.html">Tours</a><a href="about.html">About</a
+          ><a href="our-drivers.html">Zip Team</a
+          ><a href="advertise.html">Advertise</a
+          ><a href="contact.html">Contact</a
+          ><a href="gallery.html">The good times gallery</a>
+        </div>
+        <div>
+          <h3>Where & when</h3>
+          <p>Hyde Park · Downtown<br />Ybor City · Tampa Heights</p>
+          <p>
+            City & brewery tours: Every day<br />Golf cart taxi: Friday,
+            Saturday & events
+          </p>
+          <a href="services.html#boundary">View our service area</a>
+        </div>
+        <div>
+          <h3>Say hello</h3>
+          <a href="tel:+18137740404">(813) 774-0404</a
+          ><a href="mailto:zipridetampa@gmail.com">zipridetampa@gmail.com</a>
+          <p>1802 N. Howard Ave, Unit 4093<br />Tampa, Florida 33607</p>
+          <a class="btn outline" href="consent.html">Tour consent form</a>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>© 2026 Zip Ride Enterprise, LLC.</span
+        ><span>Made for getting out there.</span
+        ><a href="terms-of-service-4.html">Terms of service</a>
+      </div>
+    </footer>
+    <dialog id="lightbox">
+      <button aria-label="Close photo" class="close-lightbox">×</button
+      ><img alt="Enlarged Zip Ride gallery photo" />
+      <p></p>
+    </dialog>
+  </body>
+</html>
