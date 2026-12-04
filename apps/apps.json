@@ -48,5 +48,14 @@
     "image": "",
     "androidJoinUrl": "https://play.google.com/store/apps/details?id=com.lockreceipts.app",
     "webJoinUrl": "https://play.google.com/apps/testing/com.lockreceipts.app"
+  },
+  {
+    "name": "2048",
+    "packageId": "com.dhakalappify.game2048",
+    "description": "Classic 2048 game with new twist.",
+    "status": "upcoming",
+    "image": "",
+    "androidJoinUrl": "https://play.google.com/store/apps/details?id=com.dhakalappify.game2048",
+    "webJoinUrl": "https://play.google.com/apps/testing/com.dhakalappify.game2048"
   }
 ]
